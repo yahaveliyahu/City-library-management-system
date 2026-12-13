@@ -14,7 +14,7 @@ PostgreSQL 16 starts and the files in `sql/` run automatically, in order (schema
 
 ## Entity-Relationship Diagram
 
-![ERD](docs/ERD.png)
+<img width="4000" height="2250" alt="ERD" src="https://github.com/user-attachments/assets/3a9bb366-00c7-4e31-a6ac-4c0c6cff5396" />
 
 ## Schema
 
